@@ -17,9 +17,9 @@ namespace Task_4_2
 {
     internal class Program
     {
+        public static readonly WebClient dlPic = new WebClient();
         public static async Task DownloadPictureAsync(string path, string jpgUrl)
         {
-            WebClient dlPic = new WebClient();
             await dlPic.DownloadFileTaskAsync(jpgUrl, path);
         }
         static async Task Main(string[] args)

@@ -14,9 +14,9 @@ namespace Task_4
 {
     internal class Program
     {
+        public static readonly WebClient dlPic = new WebClient();
         public static void downloadPicture(string path, string jpgUrl)
         { 
-            WebClient dlPic = new WebClient();
             dlPic.DownloadFile(jpgUrl, path);
         }
         static void Main(string[] args)

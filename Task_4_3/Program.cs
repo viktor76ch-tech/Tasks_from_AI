@@ -20,9 +20,9 @@ namespace Task_4_3
 {
     internal class Program
     {
+        public static readonly HttpClient dlPic = new HttpClient();
         public static async Task<byte[]> DownloadPictureAsync(string jpgUrl)
         { 
-            HttpClient dlPic = new HttpClient();
             byte[] picture = null;
             picture = await dlPic.GetByteArrayAsync(jpgUrl);
             return picture;
