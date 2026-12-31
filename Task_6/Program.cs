@@ -15,19 +15,18 @@ using System.Linq;
 
 namespace Task_6
 {
+    public class Product
+    {
+        public string Name { get; set; }
+        public double Price { get; set; }
+        public Product(string name, double price)
+        {
+            Name = name;
+            Price = price;
+        }
+    }
     internal class Program
     {
-        public class Product
-        {
-            public string Name { get; set; }
-            public double Price { get; set; }
-            public Product(string name, double price)
-            {
-                Name = name;
-                Price = price;
-            }
-        }
-
         static void FilterByPrice(List<Product> product, double minPrice)
         {
             var products = product
